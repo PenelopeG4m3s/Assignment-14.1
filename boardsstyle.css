@@ -1,0 +1,51 @@
+table{
+    max-width: 400px;
+    /* multiople borders in the same area will collapse into a single border */
+    border-collapse: collapse;
+}
+
+tr, th, td{
+    padding: 10px;
+}
+
+tr{
+    border: 2px solid green;
+}
+
+th{
+    background-color: navy;
+    color: lightgray;
+}
+
+tr:nth-child(even){
+    background-color: lightgray;
+    color: navy;
+}
+
+tr:hover{
+    background-color: lightgray;
+    color: crimson;
+}
+
+a{
+    color: blue;
+    background-color:white;
+    text-decoration: none;
+    padding: 7px 17px;
+    border: 5px solid white;
+}
+
+a:hover{
+    color: blue;
+    background-color: white;
+    text-decoration: none;
+    border: 5px solid black;
+}
+
+b{
+    color: white;
+    background-color: blue;
+    text-decoration: none;
+    padding: 7px 17px;
+    border: 5px solid black;
+}

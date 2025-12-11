@@ -1,0 +1,49 @@
+<!--Penelope Christianson-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Tester</title>
+    <link rel="stylesheet" href="palindrome_style.css">
+</head>
+<body>
+    <header>
+        <h1>Palindrome Tester</h1>
+
+        <!-- this will be the menu for travelling between the webpages -->
+        <nav>
+            <a href="boards.html">boards</a>
+            <a href="index.html">index</a>
+            <a href="input_example.html">input_example</a>
+            <a href="strings.html">strings</a>
+            <a href="w4game.html">w4game</a>
+            <b href="palindrome.html">palindrome</b>
+            <a href="NewFile.html">NewFile</a>
+            <a href="class.html">class</a>
+            <a href="basics.html">basics</a>
+            <a href="arraypractice.html">arraypractice</a>
+            <a href="WebPage.html">WebPage</a>
+            <a href="table.html">table</a>
+            <br>
+        </nav>
+    </header>
+    <main>
+        <!-- make it so the form will not submit - since this is a client-side test-->
+        <form onsubmit="return false;">
+            <label for="txtInput">Word to test: </label>
+            <input type="text" id="txtInput" required>
+
+            <button onclick="testPalin();">Test Word</button>
+        </form>
+
+        <div id="divResult"></div>
+    </main>
+
+    <!-- Grabs the code from the palindrome_code javascript file -->
+    <script src="palindrome_code.js">
+        
+    </script>
+
+</body>
+</html>

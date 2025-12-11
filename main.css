@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(214, 210, 210);
+    color: rgb(11, 11, 82);
+}
+
+nav{
+    padding: 5px;
+    line-height: 30px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+}
+
+header{
+    text-align: center;
+}
+
+img{
+    width: 480px;
+    height: 270px;
+    position: absolute;
+    left: 25%;
+    top: 25%;
+}
+
+.myImgClass{
+    width: 150px;
+}
+
+#memeImage{
+    width: 480px;
+    height: 270px;
+}
+
+a{
+    color: blue;
+    background-color:white;
+    text-decoration: none;
+    padding: 7px 17px;
+    border: 5px solid white;
+}
+
+a:hover{
+    color: blue;
+    background-color: white;
+    text-decoration: none;
+    border: 5px solid black;
+}
+
+b{
+    color: white;
+    background-color: blue;
+    text-decoration: none;
+    padding: 7px 17px;
+    border: 5px solid black;
+}

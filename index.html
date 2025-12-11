@@ -1,0 +1,70 @@
+<!--Penelope Christianson-->
+<!-- this tells the browser this is an HTML5 webpage -->
+<!DOCTYPE html>
+<!-- this is the way the page needs to be set up, languageEnglish - leave this -->
+<html lang="en">
+<!-- this is the head section - this is primarily for the browser and search engines -->
+<head>
+    <!-- heads up to the browser that pretty much any character from any language might be-->
+    <meta charset="UTF-8">
+    <!-- this is the first step in mobile development - the webpage will look funky on a phone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- the text for the browser tab-->
+    <title>Index</title>
+    <!-- link to the external CSS file -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- link to the code in the external .js file-->
+    <script src="index_code.js"></script>
+</head>
+<!-- anything we want our user to see should go in the body section -->
+<body>
+    <!-- this is typically info at the top of the page-->
+    <header>
+        <!-- this is the page title - only use 1 h1 tag a page-->
+        <h1>Welcome to my CSC102 page</h1>
+
+        <!-- this will be the menu for travelling between the webpages -->
+        <nav>
+            <a href="boards.html">boards</a>
+            <b href="index.html">index</b>
+            <a href="input_example.html">input_example</a>
+            <a href="strings.html">strings</a>
+            <a href="w4game.html">w4game</a>
+            <a href="palindrome.html">palindrome</a>
+            <a href="NewFile.html">NewFile</a>
+            <a href="class.html">class</a>
+            <a href="basics.html">basics</a>
+            <a href="arraypractice.html">arraypractice</a>
+            <a href="WebPage.html">WebPage</a>
+            <a href="table.html">table</a>
+            <br>
+        </nav>
+    </header>
+    
+    <!-- this is a paragraph tag -->
+
+    <div>
+        <button id="btnStart" onclick="startMove();">Start Move</button>
+        <!-- the stop button shouold not be clickable when the page loads -
+         disabled="true" means the button is not clickable-->
+        <button id="btnStop" onclick="stopMove();" disabled="true">Stop Move</button>
+    </div>
+    <p>
+        <img src="OneShotWallpaper.png" id="memeImage" class="myImgClass">
+    </p>
+
+    <!-- the footer is where we put legal info, maybe a sitemap-->
+    <footer>
+        Penelope Christianson
+        <br>
+        University of Advancing Technology
+        <br>
+        2625 W. Baseline Rd
+        <br>
+        Tempe, AZ 85283
+    </footer>
+<!-- the closing body tag should be the 2nd to last line of code on each HTML page -->
+</body>
+<!-- this is our last line of our html page -->
+</html>

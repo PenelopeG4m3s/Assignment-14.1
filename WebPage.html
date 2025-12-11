@@ -1,0 +1,49 @@
+<!-- Penelope Christianson -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legally Distinct Wordle</title>
+    <link rel="stylesheet" href="NewFileStyle.css">
+</head>
+<body>
+    <header>
+        <h1>Legally Distinct Wordle!!!</h1>
+
+        <!-- this will be the menu for travelling between the webpages -->
+        <nav>
+            <a href="boards.html">boards</a>
+            <a href="index.html">index</a>
+            <a href="input_example.html">input_example</a>
+            <a href="strings.html">strings</a>
+            <a href="w4game.html">w4game</a>
+            <a href="palindrome.html">palindrome</a>
+            <a href="NewFile.html">NewFile</a>
+            <a href="class.html">class</a>
+            <a href="basics.html">basics</a>
+            <a href="arraypractice.html">arraypractice</a>
+            <b href="WebPage.html">WebPage</b>
+            <a href="table.html">table</a>
+            <br>
+        </nav>
+    </header>
+
+    <main>
+        <div id="divGuesses"></div>
+        <form method="post" action="#" name="frmInput" id="frmInput" onsubmit="return false;">
+            <!-- use the label to explain what type of information you want the user to enter in the related text box  -->
+            <label for="txtGuess">Guess</label>
+            <input type="text" name="txtGuess" id="txtGuess" placeholder="ex, Jane">
+            <br>
+            <button id="btnGuess" onclick="validateForm();">Guess</button>
+            <button id="btnRetry" hidden="true" onclick="retryGame();">Retry</button>
+        </form>
+        <div id="divResult" hidden="true">result</div>
+    </main>
+    
+    <script src="WebPageCode.js">
+        
+    </script>
+</body>
+</html>

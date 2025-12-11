@@ -1,0 +1,49 @@
+<!-- Penelope Christianson -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Sound</title>
+    <link rel="stylesheet" href="NewFileStyle.css">
+</head>
+<body>
+    <header>
+        <h1>Play Sound</h1>
+
+        <!-- this will be the menu for travelling between the webpages -->
+        <nav>
+            <a href="boards.html">boards</a>
+            <a href="index.html">index</a>
+            <a href="input_example.html">input_example</a>
+            <a href="strings.html">strings</a>
+            <a href="w4game.html">w4game</a>
+            <a href="palindrome.html">palindrome</a>
+            <b href="NewFile.html">NewFile</b>
+            <a href="class.html">class</a>
+            <a href="basics.html">basics</a>
+            <a href="arraypractice.html">arraypractice</a>
+            <a href="WebPage.html">WebPage</a>
+            <a href="table.html">table</a>
+            <br>
+        </nav>
+    </header>
+
+    <main>
+        <!-- div to hold the dynamically created audio element-->
+        <div id="divAudio"></div>
+
+        <!-- button to add audio to the page-->
+        <button id="btnAddAudio" onclick="addAudio();">Add Audio</button>
+
+        <!-- button to play and pause the audio -->
+        <button id="btnPlayAudio" hidden="true" onclick="playAudio();">Play Audio</button>
+        <button id="btnPauseAudio" hidden="true" onclick="pauseAudio();">Pause Audio</button>
+    </main>
+
+    <!-- TODO: move to an external JS file-->
+    <script src="NewFileCode.js">
+
+    </script>
+</body>
+</html>
